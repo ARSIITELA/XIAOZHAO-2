@@ -1,0 +1,49 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="lotusGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#4A5D45;stop-opacity:0.8" />
+      <stop offset="70%" style="stop-color:#1E2B24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0F1112;stop-opacity:1" />
+    </radialGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="800" height="600" fill="url(#lotusGradient)"/>
+  
+  <!-- 荷花花瓣 -->
+  <ellipse cx="400" cy="300" rx="60" ry="20" fill="none" stroke="#E0E2DF" stroke-width="2" opacity="0.6" transform="rotate(0 400 300)"/>
+  <ellipse cx="400" cy="300" rx="60" ry="20" fill="none" stroke="#E0E2DF" stroke-width="2" opacity="0.6" transform="rotate(45 400 300)"/>
+  <ellipse cx="400" cy="300" rx="60" ry="20" fill="none" stroke="#E0E2DF" stroke-width="2" opacity="0.6" transform="rotate(90 400 300)"/>
+  <ellipse cx="400" cy="300" rx="60" ry="20" fill="none" stroke="#E0E2DF" stroke-width="2" opacity="0.6" transform="rotate(135 400 300)"/>
+  <ellipse cx="400" cy="300" rx="60" ry="20" fill="none" stroke="#E0E2DF" stroke-width="2" opacity="0.6" transform="rotate(180 400 300)"/>
+  <ellipse cx="400" cy="300" rx="60" ry="20" fill="none" stroke="#E0E2DF" stroke-width="2" opacity="0.6" transform="rotate(225 400 300)"/>
+  <ellipse cx="400" cy="300" rx="60" ry="20" fill="none" stroke="#E0E2DF" stroke-width="2" opacity="0.6" transform="rotate(270 400 300)"/>
+  <ellipse cx="400" cy="300" rx="60" ry="20" fill="none" stroke="#E0E2DF" stroke-width="2" opacity="0.6" transform="rotate(315 400 300)"/>
+  
+  <!-- 花心 -->
+  <circle cx="400" cy="300" r="15" fill="#4A5D45" opacity="0.8"/>
+  
+  <!-- 荷叶 -->
+  <ellipse cx="200" cy="450" rx="80" ry="40" fill="none" stroke="#3A3226" stroke-width="2" opacity="0.4"/>
+  <ellipse cx="600" cy="150" rx="70" ry="35" fill="none" stroke="#3A3226" stroke-width="2" opacity="0.3"/>
+  
+  <!-- 标题文字 -->
+  <text x="400" y="100" font-family="serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#E0E2DF" filter="url(#softGlow)">荷花电商平台</text>
+  <text x="400" y="130" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#4A5D45" opacity="0.8">Lotus E-commerce Platform</text>
+  
+  <!-- 装饰元素 -->
+  <rect x="100" y="500" width="600" height="2" fill="#4A5D45" opacity="0.3"/>
+  <circle cx="150" cy="501" r="3" fill="#4A5D45" opacity="0.5"/>
+  <circle cx="650" cy="501" r="3" fill="#4A5D45" opacity="0.5"/>
+  
+  <!-- 购物图标暗示 -->
+  <rect x="320" y="420" width="40" height="30" fill="none" stroke="#4A5D45" stroke-width="2" opacity="0.4" rx="5"/>
+  <rect x="440" y="420" width="40" height="30" fill="none" stroke="#4A5D45" stroke-width="2" opacity="0.4" rx="5"/>
+</svg>

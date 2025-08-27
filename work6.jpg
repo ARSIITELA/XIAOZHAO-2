@@ -1,0 +1,76 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0F1112;stop-opacity:1" />
+      <stop offset="40%" style="stop-color:#1E2B24;stop-opacity:0.9" />
+      <stop offset="60%" style="stop-color:#3A3226;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#0F1112;stop-opacity:1" />
+    </linearGradient>
+    <filter id="brandGlow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="800" height="600" fill="url(#brandGradient)"/>
+  
+  <!-- 主要品牌标识 - 抽象沼泽图形 -->
+  <circle cx="400" cy="300" r="120" fill="none" stroke="#4A5D45" stroke-width="4" opacity="0.6"/>
+  <circle cx="400" cy="300" r="80" fill="none" stroke="#4A5D45" stroke-width="2" opacity="0.4"/>
+  <circle cx="400" cy="300" r="40" fill="#4A5D45" opacity="0.2"/>
+  
+  <!-- 沼泽波纹效果 -->
+  <path d="M 280 300 Q 340 280 400 300 Q 460 320 520 300" 
+        fill="none" stroke="#4A5D45" stroke-width="3" opacity="0.5"/>
+  <path d="M 300 320 Q 350 300 400 320 Q 450 340 500 320" 
+        fill="none" stroke="#4A5D45" stroke-width="2" opacity="0.4"/>
+  <path d="M 320 280 Q 360 260 400 280 Q 440 300 480 280" 
+        fill="none" stroke="#4A5D45" stroke-width="2" opacity="0.3"/>
+  
+  <!-- 品牌名称 -->
+  <text x="400" y="180" font-family="serif" font-size="48" font-weight="bold" text-anchor="middle" fill="#E0E2DF" filter="url(#brandGlow)">小沼</text>
+  <text x="400" y="210" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#4A5D45" opacity="0.7">XIAO ZHAO</text>
+  
+  <!-- 副标题 -->
+  <text x="400" y="450" font-family="serif" font-size="24" text-anchor="middle" fill="#E0E2DF" opacity="0.8">品牌视觉设计</text>
+  <text x="400" y="480" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#4A5D45" opacity="0.6">Brand Visual Identity</text>
+  
+  <!-- 装饰性元素 - 四角标记 -->
+  <rect x="150" y="150" width="20" height="3" fill="#3A3226" opacity="0.5"/>
+  <rect x="150" y="150" width="3" height="20" fill="#3A3226" opacity="0.5"/>
+  
+  <rect x="630" y="150" width="20" height="3" fill="#3A3226" opacity="0.5"/>
+  <rect x="647" y="150" width="3" height="20" fill="#3A3226" opacity="0.5"/>
+  
+  <rect x="150" y="447" width="20" height="3" fill="#3A3226" opacity="0.5"/>
+  <rect x="150" y="430" width="3" height="20" fill="#3A3226" opacity="0.5"/>
+  
+  <rect x="630" y="447" width="20" height="3" fill="#3A3226" opacity="0.5"/>
+  <rect x="647" y="430" width="3" height="20" fill="#3A3226" opacity="0.5"/>
+  
+  <!-- 品牌色彩展示 -->
+  <rect x="100" y="520" width="40" height="20" fill="#0F1112" stroke="#4A5D45" stroke-width="1"/>
+  <rect x="150" y="520" width="40" height="20" fill="#1E2B24" stroke="#4A5D45" stroke-width="1"/>
+  <rect x="200" y="520" width="40" height="20" fill="#3A3226" stroke="#4A5D45" stroke-width="1"/>
+  <rect x="250" y="520" width="40" height="20" fill="#4A5D45" stroke="#4A5D45" stroke-width="1"/>
+  <rect x="300" y="520" width="40" height="20" fill="#E0E2DF" stroke="#4A5D45" stroke-width="1"/>
+  
+  <!-- 色彩标签 -->
+  <text x="120" y="560" font-family="monospace" font-size="8" text-anchor="middle" fill="#4A5D45" opacity="0.6">#0F1112</text>
+  <text x="170" y="560" font-family="monospace" font-size="8" text-anchor="middle" fill="#4A5D45" opacity="0.6">#1E2B24</text>
+  <text x="220" y="560" font-family="monospace" font-size="8" text-anchor="middle" fill="#4A5D45" opacity="0.6">#3A3226</text>
+  <text x="270" y="560" font-family="monospace" font-size="8" text-anchor="middle" fill="#4A5D45" opacity="0.6">#4A5D45</text>
+  <text x="320" y="560" font-family="monospace" font-size="8" text-anchor="middle" fill="#4A5D45" opacity="0.6">#E0E2DF</text>
+  
+  <!-- 几何装饰 -->
+  <polygon points="500,520 520,530 500,540 480,530" fill="none" stroke="#4A5D45" stroke-width="1" opacity="0.4"/>
+  <polygon points="550,525 565,535 550,545 535,535" fill="none" stroke="#4A5D45" stroke-width="1" opacity="0.3"/>
+  
+  <!-- 品牌理念文字 -->
+  <text x="600" y="530" font-family="serif" font-size="12" fill="#4A5D45" opacity="0.5">深邃 · 自然 · 极简</text>
+  <text x="600" y="550" font-family="sans-serif" font-size="10" fill="#3A3226" opacity="0.4">Deep · Natural · Minimal</text>
+</svg>

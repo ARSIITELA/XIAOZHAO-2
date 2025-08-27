@@ -1,0 +1,63 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="natureGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E2B24;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0F1112;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E2B24;stop-opacity:1" />
+    </linearGradient>
+    <filter id="photoEffect">
+      <feGaussianBlur stdDeviation="0.5" result="blur"/>
+      <feMerge> 
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="800" height="600" fill="url(#natureGradient)"/>
+  
+  <!-- 模拟相机取景框 -->
+  <rect x="100" y="100" width="600" height="400" fill="none" stroke="#4A5D45" stroke-width="3" opacity="0.6" stroke-dasharray="10,5"/>
+  
+  <!-- 沼泽景观元素 -->
+  <!-- 远山轮廓 -->
+  <path d="M 120 200 Q 200 180 280 200 Q 360 170 440 200 Q 520 180 600 200 Q 650 190 680 200" 
+        fill="none" stroke="#3A3226" stroke-width="2" opacity="0.5"/>
+  
+  <!-- 水面 -->
+  <ellipse cx="400" cy="400" rx="250" ry="60" fill="#0F1112" opacity="0.8" stroke="#4A5D45" stroke-width="1" opacity="0.3"/>
+  
+  <!-- 芦苇群 -->
+  <line x1="150" y1="450" x2="150" y2="250" stroke="#3A3226" stroke-width="4" opacity="0.7"/>
+  <line x1="170" y1="460" x2="170" y2="280" stroke="#3A3226" stroke-width="3" opacity="0.6"/>
+  <line x1="190" y1="440" x2="190" y2="260" stroke="#3A3226" stroke-width="3" opacity="0.5"/>
+  
+  <line x1="600" y1="450" x2="600" y2="270" stroke="#3A3226" stroke-width="4" opacity="0.6"/>
+  <line x1="620" y1="460" x2="620" y2="290" stroke="#3A3226" stroke-width="3" opacity="0.5"/>
+  <line x1="640" y1="440" x2="640" y2="280" stroke="#3A3226" stroke-width="3" opacity="0.4"/>
+  
+  <!-- 荷叶 -->
+  <ellipse cx="300" cy="380" rx="40" ry="20" fill="none" stroke="#4A5D45" stroke-width="2" opacity="0.4"/>
+  <ellipse cx="500" cy="420" rx="35" ry="18" fill="none" stroke="#4A5D45" stroke-width="2" opacity="0.3"/>
+  
+  <!-- 水鸟剪影 -->
+  <path d="M 350 250 Q 360 245 370 250 Q 375 255 370 260 Q 360 255 350 250" fill="#3A3226" opacity="0.6"/>
+  <path d="M 450 230 Q 460 225 470 230 Q 475 235 470 240 Q 460 235 450 230" fill="#3A3226" opacity="0.4"/>
+  
+  <!-- 相机信息显示 -->
+  <text x="400" y="80" font-family="monospace" font-size="24" font-weight="bold" text-anchor="middle" fill="#E0E2DF" opacity="0.8">自然摄影作品集</text>
+  <text x="400" y="550" font-family="monospace" font-size="14" text-anchor="middle" fill="#4A5D45" opacity="0.6">Nature Photography Portfolio</text>
+  
+  <!-- 相机参数显示 -->
+  <text x="120" y="130" font-family="monospace" font-size="12" fill="#4A5D45" opacity="0.5">ISO 400</text>
+  <text x="120" y="145" font-family="monospace" font-size="12" fill="#4A5D45" opacity="0.5">f/2.8</text>
+  <text x="120" y="160" font-family="monospace" font-size="12" fill="#4A5D45" opacity="0.5">1/125s</text>
+  
+  <!-- 焦点框 -->
+  <rect x="380" y="280" width="40" height="40" fill="none" stroke="#4A5D45" stroke-width="1" opacity="0.6"/>
+  <line x1="385" y1="300" x2="395" y2="300" stroke="#4A5D45" stroke-width="1" opacity="0.6"/>
+  <line x1="405" y1="300" x2="415" y2="300" stroke="#4A5D45" stroke-width="1" opacity="0.6"/>
+  <line x1="400" y1="285" x2="400" y2="295" stroke="#4A5D45" stroke-width="1" opacity="0.6"/>
+  <line x1="400" y1="305" x2="400" y2="315" stroke="#4A5D45" stroke-width="1" opacity="0.6"/>
+</svg>

@@ -1,0 +1,55 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="inkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0F1112;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#1E2B24;stop-opacity:0.8" />
+      <stop offset="70%" style="stop-color:#3A3226;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#0F1112;stop-opacity:1" />
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="800" height="600" fill="url(#inkGradient)"/>
+  
+  <!-- 水墨效果 - 主要墨迹 -->
+  <path d="M 100 300 Q 200 250 300 300 Q 400 350 500 300 Q 600 250 700 300" 
+        fill="none" stroke="#4A5D45" stroke-width="8" opacity="0.6" filter="url(#blur)"/>
+  
+  <!-- 水墨晕染效果 -->
+  <ellipse cx="250" cy="280" rx="40" ry="20" fill="#4A5D45" opacity="0.2" filter="url(#blur)"/>
+  <ellipse cx="450" cy="320" rx="35" ry="18" fill="#4A5D45" opacity="0.15" filter="url(#blur)"/>
+  <ellipse cx="600" cy="270" rx="30" ry="15" fill="#4A5D45" opacity="0.1" filter="url(#blur)"/>
+  
+  <!-- 墨点飞溅 -->
+  <circle cx="180" cy="200" r="3" fill="#3A3226" opacity="0.7"/>
+  <circle cx="320" cy="180" r="2" fill="#3A3226" opacity="0.5"/>
+  <circle cx="480" cy="190" r="4" fill="#3A3226" opacity="0.6"/>
+  <circle cx="620" cy="210" r="2" fill="#3A3226" opacity="0.4"/>
+  
+  <!-- 细线条 - 模拟毛笔笔触 -->
+  <path d="M 150 400 Q 180 380 200 400 Q 220 420 250 400" 
+        fill="none" stroke="#4A5D45" stroke-width="2" opacity="0.4"/>
+  <path d="M 350 450 Q 380 430 400 450 Q 420 470 450 450" 
+        fill="none" stroke="#4A5D45" stroke-width="1.5" opacity="0.3"/>
+  <path d="M 550 420 Q 580 400 600 420 Q 620 440 650 420" 
+        fill="none" stroke="#4A5D45" stroke-width="2" opacity="0.5"/>
+  
+  <!-- 标题 -->
+  <text x="400" y="120" font-family="serif" font-size="42" font-weight="bold" text-anchor="middle" fill="#E0E2DF" opacity="0.9">水墨交互</text>
+  <text x="400" y="160" font-family="serif" font-size="24" text-anchor="middle" fill="#4A5D45" opacity="0.7">Interactive Ink Art</text>
+  
+  <!-- 交互暗示 - 鼠标光标 -->
+  <polygon points="300,350 310,370 320,365 315,375 325,380 300,360" fill="#E0E2DF" opacity="0.6"/>
+  
+  <!-- 动态效果暗示 - 波纹 -->
+  <circle cx="300" cy="360" r="20" fill="none" stroke="#4A5D45" stroke-width="1" opacity="0.3"/>
+  <circle cx="300" cy="360" r="35" fill="none" stroke="#4A5D45" stroke-width="1" opacity="0.2"/>
+  <circle cx="300" cy="360" r="50" fill="none" stroke="#4A5D45" stroke-width="1" opacity="0.1"/>
+  
+  <!-- 底部装饰 -->
+  <path d="M 50 550 Q 150 530 250 550 Q 350 570 450 550 Q 550 530 650 550 Q 700 560 750 550" 
+        fill="none" stroke="#3A3226" stroke-width="1" opacity="0.4"/>
+</svg>
